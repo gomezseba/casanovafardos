@@ -1,116 +1,155 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CasanovaFardos - Vestite con Actitud</title>
-  <link rel="stylesheet" href="./style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CasanovaFardos — Vestite con Actitud</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <header id="header">
-    <div class="logo">
-      <span>CASANOVA</span><span>FARDOS</span>
+  <header id="header" class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-top">CASANOVA</span>
+        <span class="brand-bottom">FARDOS</span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#gorras">Gorras</a></li>
+          <li><a href="#zapatillas">Zapatillas</a></li>
+          <li><a href="#remeras">Remeras</a></li>
+          <li><a href="#pantalones">Pantalones</a></li>
+        </ul>
+      </nav>
     </div>
-    <nav>
-      <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#gorras">Gorras</a></li>
-        <li><a href="#zapatillas">Zapatillas</a></li>
-        <li><a href="#remeras">Remeras</a></li>
-        <li><a href="#pantalones">Pantalones</a></li>
-      </ul>
-    </nav>
   </header>
 
-  <section class="hero" id="inicio">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <h1>
-        <span class="casanova">CASANOVA</span><br>
-        <span class="fardos">FARDOS</span>
-      </h1>
-      <p class="tagline">Vestite con Actitud</p>
-      <a href="#gorras" class="cta-button">Ver Colección</a>
-    </div>
-	<div class="video">
-		<video autoplay loop muted playsinline>
-            <source src="img/VID-20251120-WA0078.mp4" type="video/mp4">
-          </video>
-	</div>
-	<div class="grano-derecha">
-		<img src="img/IMG-20251122-WA0000.jpg">
-	</div>
+  <!-- HERO -->
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-layer"></div>
 
-	<div class="grano-derecha2">
-		<img src="img/IMG-20251122-WA0006.jpg">
-	</div>
-  </section>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="logo-title">
+            <span class="casanova">CASANOVA</span>
+            <span class="fardos">FARDOS</span>
+          </h1>
+          <p class="tagline">Vestite con actitud — Streetwear &amp; Essentials</p>
+          <a class="btn btn-primary" href="#gorras">Ver colección</a>
+        </div>
 
-  <section id="gorras">
-    <div class="section-content">
-      <div class="section-text">
-        <h2>Gorras</h2>
-        <p>Descubrí nuestra colección exclusiva de gorras. Desde clásicas hasta diseños únicos con bordados personalizados.</p>
-        <p>Encontrá tu estilo y llevalo con actitud.</p>
+        <div class="hero-media">
+          <!-- Si el video pesa mucho y tarda, se puede reemplazar por una imagen poster -->
+          <div class="video-wrap">
+            <video autoplay loop muted playsinline poster="img/IMG-20251122-WA0000.jpg">
+              <source src="img/VID-20251120-WA0078.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="hero-grid">
+            <img src="img/IMG-20251122-WA0000.jpg" alt="Foto 1">
+            <img src="img/IMG-20251122-WA0006.jpg" alt="Foto 2">
+          </div>
+        </div>
       </div>
-      <div class="section-image">
-        <img src="img/IMG-20251122-WA0000.jpg" alt="Gorras">
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="zapatillas">
-    <div class="section-content">
-      <div class="section-image">
-        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Zapatillas">
-      </div>
-      <div class="section-text">
-        <h2>Zapatillas</h2>
-        <p>Las mejores marcas y modelos del mercado. Nike, Adidas, Puma y mucho más.</p>
-        <p>Comodidad y estilo en cada paso.</p>
-      </div>
-    </div>
-  </section>
+    <!-- SECCIONES DE PRODUCTOS -->
+    <section id="gorras" class="section section-alt">
+      <div class="container section-inner">
+        <div class="section-head">
+          <h2>Gorras</h2>
+          <p>Diseños exclusivos y bordados que marcan la diferencia.</p>
+        </div>
 
-  <section id="remeras">
-    <div class="section-content">
-      <div class="section-text">
-        <h2>Remeras</h2>
-        <p>Remeras de primera calidad con diseños únicos. Perfectas para cualquier ocasión.</p>
-        <p>Expresá tu personalidad con nuestras prendas.</p>
-      </div>
-      <div class="section-image">
-        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800" alt="Remeras">
-      </div>
-    </div>
-  </section>
+        <div class="cards">
+          <article class="card">
+            <img src="img/IMG-20251122-WA0000.jpg" alt="Gorra 1">
+            <div class="card-body">
+              <h3>Gorra Classic</h3>
+              <p>Clásica, cómoda y con el logo bordado.</p>
+              <a class="btn btn-outline" href="#">Ver</a>
+            </div>
+          </article>
 
-  <section id="pantalones">
-    <div class="section-content">
-      <div class="section-image">
-        <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800" alt="Pantalones">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Gorra 2">
+            <div class="card-body">
+              <h3>Gorra Premium</h3>
+              <p>Material premium y diseño urbano.</p>
+              <a class="btn btn-outline" href="#">Ver</a>
+            </div>
+          </article>
+        </div>
       </div>
-      <div class="section-text">
-        <h2>Pantalones</h2>
-        <p>Jeans, joggers, cargo y más. La mejor calidad al mejor precio.</p>
-        <p>Completá tu look con nuestros pantalones.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>
-    <div class="footer-content">
-      <div class="footer-logo">
-        <span>CASANOVA</span><span>FARDOS</span>
+    <section id="zapatillas" class="section">
+      <div class="container section-inner reverse">
+        <div class="section-media">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200" alt="Zapatillas">
+        </div>
+        <div class="section-head">
+          <h2>Zapatillas</h2>
+          <p>Las mejores marcas y modelos — confort y estilo en cada paso.</p>
+        </div>
       </div>
-      <p style="font-size: 20px; font-style: italic; margin: 20px 0;">Vestite con Actitud</p>
-      <div class="social-links">
-        <a href="#" title="Instagram">IG</a>
-        <a href="#" title="Facebook">FB</a>
-        <a href="#" title="WhatsApp">WA</a>
+    </section>
+
+    <section id="remeras" class="section section-alt">
+      <div class="container section-inner">
+        <div class="section-head">
+          <h2>Remeras</h2>
+          <p>Remeras de primera calidad con diseños únicos y contemporáneos.</p>
+        </div>
+        <div class="section-media">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1200" alt="Remeras">
+        </div>
       </div>
-      <p style="color: #888; margin-top: 30px;">© 2024 CasanovaFardos. Todos los derechos reservados.</p>
+    </section>
+
+    <section id="pantalones" class="section">
+      <div class="container section-inner reverse">
+        <div class="section-media">
+          <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=1200" alt="Pantalones">
+        </div>
+        <div class="section-head">
+          <h2>Pantalones</h2>
+          <p>Jeans, joggers, cargo y más — completá tu look.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio">
+          <span class="brand-top">CASANOVA</span>
+          <span class="brand-bottom">FARDOS</span>
+        </a>
+        <p class="muted">Vestite con Actitud</p>
+      </div>
+
+      <div class="social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="WhatsApp">WA</a>
+      </div>
+
+      <p class="copyright">© 2024 CasanovaFardos. Todos los derechos reservados.</p>
     </div>
   </footer>
 
