@@ -1,158 +1,279 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>CasanovaFardos — Vestite con Actitud</title>
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="./style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casanova Fardos - Ropa Americana Urbana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header id="header" class="header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio">
-        <span class="brand-top">CASANOVA</span>
-        <span class="brand-bottom">FARDOS</span>
-      </a>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-red">CASANOVA</span>
+                    <span class="logo-blue"> FARDOS</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="nav-menu" id="navMenu">
+                    <a href="#inicio" class="nav-link">INICIO</a>
+                    <a href="#estilo" class="nav-link">ESTILO</a>
+                    <a href="#ubicacion" class="nav-link">UBICACIÓN</a>
+                </div>
 
-      <button id="nav-toggle" class="nav-toggle" aria-label="Abrir menú">
-        <span></span><span></span><span></span>
-      </button>
+                <!-- Mobile Menu Button -->
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
 
-      <nav class="nav" id="nav">
-        <ul>
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#gorras">Gorras</a></li>
-          <li><a href="#zapatillas">Zapatillas</a></li>
-          <li><a href="#remeras">Remeras</a></li>
-          <li><a href="#pantalones">Pantalones</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id ="mobileMenu">
+            <a href="#inicio" class="mobile-link">INICIO</a>
+            <a href="#estilo" class="mobile-link">ESTILO</a>
+            <a href="#ubicacion" class="mobile-link">UBICACIÓN</a>
+        </div>
+    </nav>
 
-  <!-- HERO -->
-  <main>
+    <!-- Hero Section -->
     <section id="inicio" class="hero">
-      <div class="hero-layer"></div>
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Left Content -->
+                <div class="hero-content">
+                  <div class="hero-logo-container">
+                      <img src="img/logoC.jpg" alt="Casanova Fardos" class="hero-logo">
+                  </div>
+                    <div class="hero-title">
+                        <h1 class="title-line-1">VESTITE</h1>
+                        <h1 class="title-line-2">CON</h1>
+                        <h1 class="title-line-3">ACTITUD</h1>
+                    </div>
+                    
+                    <p class="hero-subtitle">
+                        La mejor selección de ropa americana urbana. Hip-hop, streetwear y estilo sin límites.
+                    </p>
+                    
+                    <button class="cta-button">VENÍ AL LOCAL</button>
+                </div>
 
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <h1 class="logo-title">
-            <span class="casanova">CASANOVA</span>
-            <span class="fardos">FARDOS</span>
-          </h1>
-          <p class="tagline">Vestite con actitud — Streetwear &amp; Essentials</p>
-          <a class="btn btn-primary" href="#gorras">Ver colección</a>
-        </div>
-
-        <div class="hero-media">
-          <!-- Si el video pesa mucho y tarda, se puede reemplazar por una imagen poster -->
-          <div class="video-wrap">
-            <video autoplay loop muted playsinline poster="img/IMG-20251122-WA0000.jpg">
-              <source src="img/VID-20251120-WA0078.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="hero-grid">
-            <img src="img/IMG-20251122-WA0000.jpg" alt="Foto 1">
-            <img src="img/IMG-20251122-WA0006.jpg" alt="Foto 2">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIONES DE PRODUCTOS -->
-    <section id="gorras" class="section section-alt">
-      <div class="container section-inner">
-        <div class="section-head">
-          <h2>Gorras</h2>
-          <p>Diseños exclusivos y bordados que marcan la diferencia.</p>
-        </div>
-
-        <div class="cards">
-          <article class="card">
-            <img src="img/IMG-20251122-WA0000.jpg" alt="Gorra 1">
-            <div class="card-body">
-              <h3>Gorra Classic</h3>
-              <p>Clásica, cómoda y con el logo bordado.</p>
-              <a class="btn btn-outline" href="#">Ver</a>
+                <!-- Right - Vertical Video Container -->
+                <div class="hero-video-container">
+                    <div class="video-wrapper">
+                <video class="video-placeholder" autoplay loop muted playsinline>
+                    <source src="img/VID-20251120-WA0078.mp4" type="video/mp4">
+                </video>
+                    <div class="video-glow"></div>
+                    </div>
+                </div>
             </div>
-          </article>
+        </div>
+    </section>
 
-          <article class="card">
-            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Gorra 2">
-            <div class="card-body">
-              <h3>Gorra Premium</h3>
-              <p>Material premium y diseño urbano.</p>
-              <a class="btn btn-outline" href="#">Ver</a>
+    <!-- Fardos Frescos Section -->
+    <section class="fardos-section">
+        <div class="container">
+            <div class="fardos-content">
+                <div class="fardos-header">
+                    <h2 class="fardos-title">
+                        <span class="fardos-accent">FARDOS FRESCOS</span>
+                        <span class="fardos-white">CADA SEMANA</span>
+                    </h2>
+                    <p class="fardos-subtitle">Renovamos nuestro stock constantemente para que siempre encuentres lo último en moda urbana</p>
+                </div>
+
+                <div class="badges-grid">
+                    <div class="badge-card badge-red">
+                        <div class="badge-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 7h-9"></path>
+                                <path d="M14 17H5"></path>
+                                <circle cx="17" cy="17" r="3"></circle>
+                                <circle cx="7" cy="7" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="badge-title">INGRESO SEMANAL</h3>
+                        <p class="badge-text">Fardos nuevos todos los jueves. Stock renovado constantemente.</p>
+                    </div>
+
+                    <div class="badge-card badge-blue">
+                        <div class="badge-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 11l3 3L22 4"></path>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                        </div>
+                        <h3 class="badge-title">100% AMERICANA</h3>
+                        <p class="badge-text">Calidad garantizada directo de USA. Ropa original, sin réplicas.</p>
+                    </div>
+
+                    <div class="badge-card badge-red">
+                        <div class="badge-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="badge-title">PIEZAS ÚNICAS</h3>
+                        <p class="badge-text">Encontrá lo que nadie más tiene. Cada fardo es una sorpresa.</p>
+                    </div>
+                </div>
             </div>
-          </article>
         </div>
-      </div>
     </section>
 
-    <section id="zapatillas" class="section">
-      <div class="container section-inner reverse">
-        <div class="section-media">
-          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200" alt="Zapatillas">
+    <!-- Estilo Sin Límites Section -->
+    <section id="estilo" class="estilo-section">
+        <div class="estilo-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-white">ESTILO SIN </span>
+                    <span class="title-red">LÍMITES</span>
+                </h2>
+                <p class="section-subtitle">Marcas que definen la calle</p>
+            </div>
+
+            <!-- Asymmetric Grid -->
+            <div class="brands-grid">
+                <!-- Large Item -->
+                <div class="brand-item large">
+                    <div class="brand-content">
+                        <div class="brand-name large-brand">NIKE</div>
+                        <p class="brand-description">Zapatillas exclusivas</p>
+                    </div>
+                    <div class="brand-overlay"></div>
+                </div>
+
+                <!-- Small Items -->
+                <div class="brand-item small blue">
+                    <div class="brand-content">
+                        <div class="brand-name">JORDAN</div>
+                    </div>
+                </div>
+
+                <div class="brand-item small red">
+                    <div class="brand-content">
+                        <div class="brand-name">ADIDAS</div>
+                    </div>
+                </div>
+
+                <div class="brand-item small blue">
+                    <div class="brand-content">
+                        <div class="brand-name small-text">NEW ERA</div>
+                    </div>
+                </div>
+
+                <div class="brand-item small red">
+                    <div class="brand-content">
+                        <div class="brand-name small-text">Y MÁS</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="features-grid">
+                <div class="feature-card blue-border">
+                    <div class="feature-number">100%</div>
+                    <p class="feature-text">Original Americana</p>
+                </div>
+                <div class="feature-card red-border">
+                    <div class="feature-number red">STOCK</div>
+                    <p class="feature-text">Renovación constante</p>
+                </div>
+                <div class="feature-card blue-border">
+                    <div class="feature-number">ÚNICO</div>
+                    <p class="feature-text">Estilo exclusivo</p>
+                </div>
+            </div>
         </div>
-        <div class="section-head">
-          <h2>Zapatillas</h2>
-          <p>Las mejores marcas y modelos — confort y estilo en cada paso.</p>
-        </div>
-      </div>
     </section>
 
-    <section id="remeras" class="section section-alt">
-      <div class="container section-inner">
-        <div class="section-head">
-          <h2>Remeras</h2>
-          <p>Remeras de primera calidad con diseños únicos y contemporáneos.</p>
+    <!-- Footer & Location -->
+    <footer id="ubicacion" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Map -->
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <svg class="map-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <p class="map-title">VISITANOS</p>
+                        <p class="map-text">Mapa de ubicación</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="footer-brand">
+                        <h3 class="footer-title">
+                            <span class="logo-red">CASANOVA</span>
+                            <span class="logo-blue"> FARDOS</span>
+                        </h3>
+                        <p class="footer-subtitle">Tu tienda de ropa americana urbana</p>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <p class="contact-label">Dirección</p>
+                                <p class="contact-value">Av. Principal 1234, Buenos Aires</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <p class="contact-label">Teléfono</p>
+                                <p class="contact-value">+54 11 1234-5678</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <p class="social-label">SEGUINOS EN REDES</p>
+                        <div class="social-buttons">
+                            <a href="#" class="social-btn instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A1 1 0 0 1 17.5 12c0 .63-.5 1.13-1.13 1.13"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-btn facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Casanova Fardos. Todos los derechos reservados.</p>
+            </div>
         </div>
-        <div class="section-media">
-          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1200" alt="Remeras">
-        </div>
-      </div>
-    </section>
+    </footer>
 
-    <section id="pantalones" class="section">
-      <div class="container section-inner reverse">
-        <div class="section-media">
-          <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=1200" alt="Pantalones">
-        </div>
-        <div class="section-head">
-          <h2>Pantalones</h2>
-          <p>Jeans, joggers, cargo y más — completá tu look.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a class="brand" href="#inicio">
-          <span class="brand-top">CASANOVA</span>
-          <span class="brand-bottom">FARDOS</span>
-        </a>
-        <p class="muted">Vestite con Actitud</p>
-      </div>
-
-      <div class="social">
-        <a href="#" aria-label="Instagram">IG</a>
-        <a href="#" aria-label="Facebook">FB</a>
-        <a href="#" aria-label="WhatsApp">WA</a>
-      </div>
-
-      <p class="copyright">© 2024 CasanovaFardos. Todos los derechos reservados.</p>
-    </div>
-  </footer>
-
-  <script src="./script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
