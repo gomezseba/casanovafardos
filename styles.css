@@ -884,7 +884,7 @@ body {
     object-fit: cover;
     object-position: center;
     border-radius: 1.5rem;
-    transform: scale(1.3);
+    transform: scale(1.5);
 }
 
 .video-placeholder video {
@@ -971,7 +971,7 @@ body {
     }
     
     .video-placeholder video {
-        transform: scale(2.5);  /* Ajustá este número */
+        transform: scale(1);  /* Ajustá este número */
     }
 
 }
@@ -983,12 +983,163 @@ body {
         max-width: 80vw;
     }
     .video-placeholder video {
-        transform: scale(2.5);
+        transform: scale(1);
     }
 }
 
 @media (max-width: 991px) {
     .video-wrapper .video-placeholder video {
-        transform: scale(2.5) !important;
+        transform: scale(1) !important;
+    }
+}
+
+.brand-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: 100%;
+    transform: translate(-50%, -50%) scale(1);
+    object-fit: cover;
+    z-index: 1;
+    opacity: 0.3;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Ajuste para el item grande (NIKE) */
+.brand-item.large .brand-video {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* Ajustes responsive para diferentes tamaños */
+@media (max-width: 767px) {
+    .brand-video {
+        transform: translate(-50%, -50%) scale(1);
+    }
+    
+    .brand-item.large .brand-video {
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .brand-video {
+        transform: translate(-50%, -50%) scale(1);
+    }
+    
+    .brand-item.large .brand-video {
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+/* Al hacer hover, el video se hace más visible */
+.brand-item:hover .brand-video {
+    opacity: 0.5;
+}
+
+/* Asegurar que el contenido y overlay estén sobre el video */
+.brand-content {
+    position: relative;
+    z-index: 3;
+}
+
+.brand-overlay {
+    z-index: 2;
+}
+
+/* Asegurar que el texto sea legible sobre el video */
+.brand-name {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.brand-description {
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+/*  BADGES  */
+
+.badge-card {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Video o imagen de fondo en badges */
+.badge-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: 100%;
+    transform: translate(-50%, -50%) scale(1.2);
+    object-fit: cover;
+    z-index: 1;
+    opacity: 0.4;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Al hacer hover, el video se hace más visible */
+.badge-card:hover .badge-video {
+    opacity: 0.6;
+    transform: translate(-50%, -50%) scale(1.25);
+}
+
+/* Overlay oscuro para mejor legibilidad - DEBE ESTAR SOBRE EL VIDEO */
+.badge-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(10, 10, 10, 0.6) 0%, rgba(26, 26, 26, 0.5) 100%);
+    z-index: 2;
+    pointer-events: none;
+    border-radius: 1.5rem;
+}
+
+/* Asegurar que todo el contenido esté sobre el video Y el overlay */
+.badge-card .badge-icon {
+    position: relative;
+    z-index: 10;
+}
+
+.badge-card .badge-title {
+    position: relative;
+    z-index: 10;
+}
+
+.badge-card .badge-text {
+    position: relative;
+    z-index: 10;
+}
+
+/* Mejorar legibilidad con sombras en el texto */
+.badge-title {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.badge-text {
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Ajustes responsive */
+@media (max-width: 767px) {
+    .badge-video {
+        transform: translate(-50%, -50%) scale(1.3);
+    }
+    
+    .badge-card:hover .badge-video {
+        transform: translate(-50%, -50%) scale(1.35);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .badge-video {
+        transform: translate(-50%, -50%) scale(1.25);
+    }
+    
+    .badge-card:hover .badge-video {
+        transform: translate(-50%, -50%) scale(1.3);
     }
 }
