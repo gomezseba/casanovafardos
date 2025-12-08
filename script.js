@@ -119,13 +119,12 @@ window.addEventListener('scroll', () => {
 const socialButtons = document.querySelectorAll('.social-btn');
 socialButtons.forEach(btn => {
     btn.addEventListener('click', (e) => {
-        e.preventDefault();
-        // Aquí puedes agregar los links reales de redes sociales
-        // Por ejemplo:
-        // if (btn.classList.contains('instagram')) {
-        //     window.open('https://instagram.com/casanovafardos', '_blank');
-        // }
-        console.log('Link de red social clickeado');
+       // Si es el botón de Facebook, mostrar alerta
+        if (btn.classList.contains('facebook')) {
+            e.preventDefault();
+            alert('¡PRÓXIMAMENTE! 🚀\n\nEstamos trabajando en nuestra página de Facebook.');
+        }
+        // Instagram se abre normalmente si tiene link
     });
 });
 
