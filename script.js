@@ -53,7 +53,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         const target = document.querySelector(this.getAttribute('href'));
         
         if (target) {
-            const offsetTop = target.offsetTop - 80; // Compensar altura del navbar
+            const offsetTop = target.offsetTop - 70; // Compensar altura del navbar (70px)
             window.scrollTo({
                 top: offsetTop,
                 behavior: 'smooth'
@@ -87,32 +87,57 @@ animatedElements.forEach(el => {
     observer.observe(el);
 });
 
+// ===== REPRODUCCIÓN INTELIGENTE DE VIDEOS =====
+// Observer para reproducir/pausar videos según visibilidad
+const videoObserverOptions = {
+    threshold: 0.3, // 50% del video debe ser visible
+    rootMargin: '0px'
+};
+
+const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        const video = entry.target;
+        
+        if (entry.isIntersecting) {
+            // Video visible - reproducir
+            video.play().catch(err => {
+                console.log('Error al reproducir video:', err);
+            });
+        } else {
+            // Video no visible - pausar
+            video.pause();
+        }
+    });
+}, videoObserverOptions);
+
+// Observar todos los videos del sitio
+const allVideos = document.querySelectorAll('video');
+allVideos.forEach(video => {
+    // Quitar autoplay del HTML para control manual
+    video.removeAttribute('autoplay');
+    
+    // Observar el video
+    videoObserver.observe(video);
+    
+    // Pausar inicialmente si no está en viewport
+    video.pause();
+});
+
 // ===== CTA BUTTON INTERACTION =====
 const ctaButton = document.querySelector('.cta-button');
 
 ctaButton.addEventListener('click', () => {
-    // Puedes agregar aquí la lógica para abrir WhatsApp, Google Maps, etc.
-    // Ejemplo: redirigir a ubicación
+    // Redirigir a ubicación
     const ubicacionSection = document.getElementById('ubicacion');
     ubicacionSection.scrollIntoView({ behavior: 'smooth' });
     
-    // O abrir WhatsApp
-    // window.open('https://wa.me/5491112345678?text=Hola!%20Quiero%20conocer%20más%20sobre%20Casanova%20Fardos', '_blank');
+    // ALTERNATIVAS (descomenta la que prefieras):
     
-    // O abrir Google Maps
-    // window.open('https://maps.google.com/?q=Av.+Principal+1234+Buenos+Aires', '_blank');
-});
-
-// ===== PARALLAX EFFECT (OPCIONAL) =====
-window.addEventListener('scroll', () => {
-    const scrolled = window.pageYOffset;
-    const heroContent = document.querySelector('.hero-content');
-    const videoWrapper = document.querySelector('.video-wrapper');
+    // Opción 1: Abrir WhatsApp
+    // window.open('https://wa.me/5491167219665?text=Hola!%20Quiero%20conocer%20más%20sobre%20Casanova%20Fardos', '_blank');
     
-    if (heroContent && videoWrapper) {
-        heroContent.style.transform = `translateY(${scrolled * 0.3}px)`;
-        videoWrapper.style.transform = `translateY(${scrolled * 0.2}px)`;
-    }
+    // Opción 2: Abrir Google Maps
+    // window.open('https://www.google.com/maps?q=Hilario+de+Almeira+3377,+Isidro+Casanova,+Buenos+Aires', '_blank');
 });
 
 // ===== PREVENIR COMPORTAMIENTO POR DEFECTO DE ENLACES SOCIALES =====
